@@ -1,0 +1,16 @@
+model_list:
+  - model_name: claude-sonnet-5-5
+    litellm_params:
+      model: anthropic/claude-sonnet-5-5
+      api_base: https://api.getapi.trade
+      api_key: os.environ/GETAPI_API_KEY
+  - model_name: gpt-6.2-sol
+    litellm_params:
+      model: openai/gpt-6.2-sol
+      api_base: https://api.getapi.trade/v1
+      api_key: os.environ/GETAPI_API_KEY
+  - model_name: deepseek-v4.1-flash
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: https://api.getapi.trade/v1
+      api_key: os.environ/GETAPI_API_KEY
