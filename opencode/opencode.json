@@ -1,0 +1,30 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "getapi": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "GetAPI",
+      "options": {
+        "baseURL": "https://api.getapi.trade/v1",
+        "apiKey": "{env:GETAPI_API_KEY}"
+      },
+      "models": {
+        "claude-opus-5-5": {
+          "name": "Claude Opus 5.5"
+        },
+        "claude-sonnet-5-5": {
+          "name": "Claude Sonnet 5.5"
+        },
+        "gpt-6.2-sol": {
+          "name": "GPT-6.2 Sol"
+        },
+        "gemini-4-neon": {
+          "name": "Gemini 4 Neon"
+        },
+        "deepseek-v4.1-flash": {
+          "name": "DeepSeek V4.1 Flash"
+        }
+      }
+    }
+  }
+}
