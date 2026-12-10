@@ -1,0 +1,19 @@
+name: GetAPI
+version: 1.0.0
+schema: v1
+models:
+  - name: Claude Sonnet 5.5 (GetAPI)
+    provider: anthropic
+    model: claude-sonnet-5-5
+    apiBase: https://api.getapi.trade
+    apiKey: ${{ secrets.GETAPI_API_KEY }}
+  - name: GPT-6.2 Sol (GetAPI)
+    provider: openai
+    model: gpt-6.2-sol
+    apiBase: https://api.getapi.trade/v1
+    apiKey: ${{ secrets.GETAPI_API_KEY }}
+  - name: DeepSeek V4.1 Flash (GetAPI)
+    provider: openai
+    model: deepseek-v4.1-flash
+    apiBase: https://api.getapi.trade/v1
+    apiKey: ${{ secrets.GETAPI_API_KEY }}
